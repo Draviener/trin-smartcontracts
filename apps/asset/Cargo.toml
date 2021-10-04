@@ -9,9 +9,8 @@ description = "Basic TAI asset"
 crate-type = ["cdylib"]
 
 [dependencies]
-trinci-sdk = { git ="https://github.com/affidaty-blockchain/trinci-sdk-rust" }
+trinci-sdk = { git = "https://github.com/affidaty-blockchain/trinci-sdk-rust" }
 serde = { version = "1.0.126", features = [ "derive" ] }
 
 [dev-dependencies]
 hex = "0.4.3"
-
