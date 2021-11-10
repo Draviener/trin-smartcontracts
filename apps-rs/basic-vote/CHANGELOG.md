@@ -26,10 +26,18 @@ Additional labels for pre-release metadata:
 * beta.x: shipped version under testing.
 * rc.x: stable release candidate.
 
+Basic Vote contract
+
+0.1.1 - 10-11-2021
+------------------
+
+* updated trinci sdk
+* rust version 2021
+
 
 0.1.0 - 14-10-2021
 ------------------
 
 Changed
-* First versione derived from vote contract
+* First version derived from vote contract
 
